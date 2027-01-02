@@ -64,13 +64,35 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Kidato is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
+Kidato is a Nairobi, Kenya based online school for K-12 students in Africa, founded in 2020 and backed by Y Combinator (Winter 2021 batch). It runs live online classes following the British/IGCSE curriculum, alongside after-school classes in coding, chess, art, sport and languages, as a lower-cost alternative to private schools. No public API, developer portal or documentation has been found for the company, and its website domain (www.kidato.com) did not resolve when checked on 2027-01-02.
 
-**Areas:** Company
+**Areas:** Company · Education · EdTech · Online School · K-12 · Kenya · Africa
 
 ## Kidato on APIs.io
 
 Everything profiled for Kidato is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/kidato/](https://apis.io/providers/kidato/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Kidato Domain Security](https://apis.io/security/kidato/kidato-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Kidato Plans Pricing](https://apis.io/plans/kidato/kidato-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Kidato Rate Limits](https://apis.io/rate-limits/kidato/kidato-rate-limits/)
 
 ## Where to find this API
 
@@ -80,7 +102,66 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/kidato/](https://apis.io/providers/kidato/).
+**Kin Score 2.1** — minimal · rubric 0.47.0 · scored 2027-01-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 2.5** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
+
+**Regulatory alignment 0.0** — Education & Research
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kidato/](https://apis.io/providers/kidato/).
 
 ## How this profile is made
 
